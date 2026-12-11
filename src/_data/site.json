@@ -1,0 +1,24 @@
+{
+  "name": "Andrew Stannard",
+  "first": "Andrew",
+  "last": "Stannard",
+  "url": "https://andrewstannard.com",
+  "description": "Products, approaches, thoughts and ideas. Talks on building small products and cutting scope.",
+  "email": "hello@andrewstannard.com",
+  "photo": "",
+  "placeholder": true,
+  "social": [
+    { "label": "GitHub", "url": "https://github.com/astannard" },
+    { "label": "LinkedIn", "url": "#" },
+    { "label": "Bluesky", "url": "#" }
+  ],
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "Projects", "url": "/projects/" },
+    { "label": "Writing", "url": "/writing/" },
+    { "label": "Speaking", "url": "/about/" }
+  ],
+  "bioShort": "Andrew Stannard builds small software products and writes about the approaches behind them at andrewstannard.com.",
+  "bioLong": "Andrew Stannard is a product builder who writes and speaks about shipping early, cutting scope and learning from what doesn't work. He has built and run products from first prototype to live users, and shares the honest version of how that went at andrewstannard.com.",
+  "topics": ["Product", "Shipping", "Small teams", "Failure", "Tools"]
+}

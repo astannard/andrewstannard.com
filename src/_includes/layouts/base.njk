@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if title and page.url != "/" %}{{ title }} | {% endif %}{{ site.name }}</title>
+<meta name="description" content="{{ summary or site.description }}">
+<link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.name }}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,800;1,400&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+{#- Per-page styling, all optional, set in any page's front matter:
+    ink:         override palette variables, e.g. { pink: "#c6ff00", blue: "#ff5500" }
+    stylesheets: extra CSS files to load, e.g. ["/assets/css/zine.css"]
+    styles:      raw CSS for this page only
+    bodyClass:   class name(s) added to <body> -#}
+{%- for sheet in stylesheets %}
+<link rel="stylesheet" href="{{ sheet }}">
+{%- endfor %}
+{%- if ink or styles %}
+<style>
+{%- if ink %}:root{ {{ ink | cssVars | safe }} }{% endif %}
+{{ styles | safe }}
+</style>
+{%- endif %}
+</head>
+<body class="{{ bodyClass }}">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035 .06" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></svg>
+<header class="top"><div class="wrap">
+<a class="logo" href="/">{{ site.first }} <b>{{ site.last }}</b></a>
+<nav class="nav" aria-label="Main">
+{%- for item in site.nav %}
+<a href="{{ item.url }}"{% if (item.url == "/" and page.url == "/") or (item.url != "/" and page.url.startsWith(item.url)) or (item.url == "/writing/" and tags and "posts" in tags) %} aria-current="page"{% endif %}>{{ item.label }}</a>
+{%- endfor %}
+</nav>
+</div></header>
+<main>
+{{ content | safe }}
+</main>
+<footer class="foot">
+<div class="wrap">
+<div>
+<p style="font:400 30px/1 var(--head);text-transform:uppercase;margin:0 0 10px">Say hello</p>
+{% if site.placeholder %}<small>Placeholder links. Swap for your real email and profiles in src/_data/site.json.</small>{% endif %}
+</div>
+<ul>
+<li><a href="/about/#contact">Email: {{ site.email }}</a></li>
+{%- for s in site.social %}
+<li><a href="{{ s.url }}">{{ s.label }}</a></li>
+{%- endfor %}
+</ul>
+<ul>
+{%- for item in site.nav %}
+<li><a href="{{ item.url }}">{{ item.label }}</a></li>
+{%- endfor %}
+<li><a href="/feed.xml">RSS feed</a></li>
+</ul>
+</div>
+<div class="giant" aria-hidden="true"><span class="mis">{{ site.last }}</span></div>
+</footer>
+<script src="/assets/js/print.js"></script>
+</body>
+</html>

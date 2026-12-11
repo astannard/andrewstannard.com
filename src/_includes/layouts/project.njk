@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+---
+<article>
+<header class="post-head wrap">
+{% if placeholder %}<p class="ph">Sample project. Replace with your own.</p>{% endif %}
+<h1 class="rough" style="margin-top:16px"><span class="mis">{{ title }}</span></h1>
+<div class="meta"><span class="stamp {{ status | statusClass }}">{{ status }}</span><span>{{ summary }}</span></div>
+<dl class="proj-meta">
+{%- for k, v in facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}
+</dl>
+</header>
+<div class="art">
+<figure class="full wrap"><canvas data-art="{{ art or 'gen:1' }}" data-cell="90" aria-hidden="true"></canvas></figure>
+{{ content | safe }}
+<nav class="next"><a href="/projects/"><span>Back to</span><strong>All projects &rarr;</strong></a></nav>
+</div>
+</article>

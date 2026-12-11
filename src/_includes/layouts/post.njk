@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+---
+<article>
+<header class="post-head wrap">
+{% if placeholder %}<p class="ph">Sample post. Replace with your own.</p>{% endif %}
+<h1 class="rough" style="margin-top:16px">{% for line in (titleLines or [title]) %}<span class="mis">{{ line }}</span> {% endfor %}</h1>
+<div class="meta">{% if category %}<span class="stamp">{{ category }}</span>{% endif %}<time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time><span>{{ content | readingTime }}</span></div>
+</header>
+<div class="art">
+{{ content | safe }}
+{%- set next = collections.posts | getPreviousCollectionItem %}
+{%- if next %}
+<nav class="next"><a href="{{ next.url }}"><span>Next post</span><strong>{{ next.data.title }} &rarr;</strong></a></nav>
+{%- endif %}
+</div>
+</article>

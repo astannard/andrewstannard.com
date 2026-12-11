@@ -1,0 +1,26 @@
+---
+title: Projects
+permalink: /projects/
+tags: []
+layout: layouts/base.njk
+eleventyExcludeFromCollections: true
+---
+<section class="phead">
+<div class="wrap">
+<h1 class="rough"><span class="mis">Projects</span></h1>
+<p>Things I've built, am building, or buried. Each one has notes on the approach, not just the screenshots.</p>
+<div class="filters" role="group" aria-label="Filter projects">
+<button data-f="all" aria-pressed="true">All</button>
+<button data-f="live" aria-pressed="false">Live</button>
+<button data-f="building" aria-pressed="false">Building</button>
+<button data-f="buried" aria-pressed="false">Buried</button>
+</div>
+</div>
+</section>
+<section class="band dots" style="padding-block:0">
+<div class="wrap grid">
+{%- for p in collections.projects | sort(attribute="data.order") %}
+<article class="card" data-s="{{ p.data.status | lower }}"><a class="cover" href="{{ p.url }}"><canvas data-art="{{ p.data.art }}" data-cell="52" aria-hidden="true"></canvas></a><span class="stamp {{ p.data.status | statusClass }}">{{ p.data.status }}</span><div class="in"><h2><a href="{{ p.url }}" style="text-decoration:none">{{ p.data.title }}</a></h2><p>{{ p.data.summary }}</p><dl>{% for k, v in p.data.facts %}<dt>{{ k }}</dt><dd>{{ v }}</dd>{% endfor %}</dl></div></article>
+{%- endfor %}
+</div>
+</section>

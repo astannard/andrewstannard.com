@@ -1,0 +1,6 @@
+[
+  { "title": "Ship the ugly version first", "format": "30 to 45 min talk", "summary": "Why polish early is a tax, and a checklist for knowing when rough is ready." },
+  { "title": "The feature graveyard", "format": "20 min talk", "summary": "What happened when I deleted one feature a month from a live product." },
+  { "title": "Roadmaps as fiction", "format": "Keynote or 45 min", "summary": "Planning in bets instead of dates, and how to talk to people who still need dates." },
+  { "title": "Five-user research sprint", "format": "Half-day workshop", "summary": "A hands-on session: write a script, run interviews in pairs, find the one thing to change." }
+]

@@ -1,0 +1,52 @@
+---
+title: Home
+heroArt: mic
+---
+<section class="hero">
+<div class="wrap">
+<div>
+{% if site.placeholder %}<p class="ph">Placeholder copy throughout. Swap in your own words.</p>{% endif %}
+<h1 class="rough" style="margin-top:18px"><span class="mis">{{ site.first }}</span><span class="mis s2">{{ site.last }}</span></h1>
+<p class="lede">I build products, write down <mark>how and why</mark> they work (or don't), and say it out loud on stages.</p>
+<div class="btns">
+{%- set latest = collections.posts | reverse | first %}
+<a class="btn" href="{{ latest.url }}">Read the latest</a>
+<a class="btn alt" href="/about/">Book me to speak</a>
+</div>
+</div>
+<div class="stage">
+<canvas data-art="{{ heroArt }}" data-cell="64" aria-label="Screenprinted halftone microphone"></canvas>
+<p class="scrawl" style="left:-4%;bottom:4%">available<br>for talks!</p>
+</div>
+</div>
+</section>
+
+<section class="band blue">
+<div class="wrap">
+<div class="head-row"><h2 class="rough">On the bench</h2><a class="more" href="/projects/">every project &rarr;</a></div>
+<div class="now">
+{%- for p in collections.projects | sort(attribute="data.order") | limit(3) %}
+<article><span class="tape"></span><a href="{{ p.url }}" class="cover"><canvas data-art="{{ p.data.art }}" data-cell="48" aria-hidden="true"></canvas></a><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p><span class="stamp {{ p.data.status | statusClass }}">{{ p.data.status }}</span></article>
+{%- endfor %}
+</div>
+</div>
+</section>
+
+<section class="band" id="writing">
+<div class="wrap">
+<div class="head-row"><h2 class="rough"><span class="mis">Writing</span></h2><a class="more" href="/writing/">all posts &rarr;</a></div>
+{%- set postlist = collections.posts | reverse | limit(4) %}
+{% include "partials/postlist.njk" %}
+</div>
+</section>
+
+<section class="band pink torn-top">
+<div class="wrap speak">
+<div><h2 class="rough">Put me on your stage</h2></div>
+<div>
+<p>Talks and workshops on building small products, cutting scope, and being honest about what didn't work. Organisers: bios, photo and talk abstracts are ready to copy.</p>
+<ul class="topics">{% for t in site.topics %}<li>{{ t }}</li>{% endfor %}</ul>
+<div class="btns"><a class="btn" href="/about/">Speaker kit</a></div>
+</div>
+</div>
+</section>

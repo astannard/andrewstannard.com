@@ -1,0 +1,5 @@
+<ol class="posts">
+{%- for post in postlist %}
+<li><a href="{{ post.url }}"><time datetime="{{ post.date | isoDate }}">{{ post.date | shortDate }}</time><div><h3>{{ post.data.title }}</h3><p>{{ post.data.summary }}</p></div>{% if post.data.category %}<span class="tag">{{ post.data.category }}</span>{% endif %}</a></li>
+{%- endfor %}
+</ol>

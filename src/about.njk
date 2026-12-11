@@ -1,0 +1,63 @@
+---
+title: About and speaking
+permalink: /about/
+---
+<section class="wrap about">
+<div class="portrait">
+{%- if site.photo %}
+<canvas data-art="photo" data-src="{{ site.photo | url }}" data-cell="80" role="img" aria-label="Portrait of {{ site.name }}"></canvas>
+{%- else %}
+<canvas data-art="head" data-cell="56" role="img" aria-label="Placeholder portrait silhouette"></canvas>
+<p class="ph">Placeholder: set "photo" in site.json and it gets halftoned the same way.</p>
+{%- endif %}
+</div>
+<div>
+<h1 class="rough"><span class="mis">Hi, I'm</span><br><span class="mis">Andy</span></h1>
+<div class="bio">
+{% if site.placeholder %}<p class="ph">Sample bio. Replace with your own.</p>{% endif %}
+<p>I make software products, mostly small ones, and I write about the approaches behind them: how to pick what to build, how to cut it down, and how to tell when it's working.</p>
+<p>I'm happiest in the gap between an idea and its first real user, and I like talking about the parts most case studies leave out.</p>
+</div>
+</div>
+</section>
+
+<section class="band black">
+<div class="wrap">
+<h2 class="rough">Speaker kit</h2>
+<div class="kit">
+<section><h3>Short bio</h3><p id="bio-s">{{ site.bioShort }}</p><button class="copy" data-copy="bio-s">Copy bio</button></section>
+<section><h3>Long bio</h3><p id="bio-l">{{ site.bioLong }}</p><button class="copy" data-copy="bio-l">Copy bio</button></section>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="head-row"><h2 class="rough"><span class="mis">Talks</span></h2>{% if site.placeholder %}<p class="ph">Talk ideas, not past talks</p>{% endif %}</div>
+<ol class="talks">
+{%- for t in talks %}
+<li><h3>{{ t.title }}</h3><span class="fmt">{{ t.format }}</span><p>{{ t.summary }}</p></li>
+{%- endfor %}
+</ol>
+</div>
+</section>
+
+<section class="band pink torn-top">
+<div class="wrap">
+<h2 class="rough">Where I'll be</h2>
+<table class="gigs">
+<thead><tr><th>When</th><th>Event</th><th>Talk</th></tr></thead>
+<tbody>
+{%- for g in gigs %}<tr><td>{{ g.when }}</td><td>{{ g.event }}</td><td>{{ g.talk }}</td></tr>{% endfor %}
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="band" id="contact">
+<div class="wrap">
+<h2 class="rough">Get in touch</h2>
+<p style="font-size:19px;font-weight:600;max-width:46ch">For talks, workshops, podcasts or just to argue about roadmaps.</p>
+<p class="contact"><a href="mailto:{{ site.email }}"><span class="mis">{{ site.email }}</span></a></p>
+</div>
+</section>
