@@ -4,7 +4,7 @@ order: 2
 status: Building
 art: "gen:2"
 link: https://videocrew.app/
-summary: A whole video crew on your phone, launching on Android and Wear OS. Script it, film it on a teleprompter, and get a finished, captioned video without touching a timeline.
+summary: I built the video app I wanted. Short directed shots, a teleprompter that guides every transition, and an edit that happens with one tap. Launching on Android and Wear OS.
 facts: { What: "Android + Wear OS app", For: "Solo creators, teachers, small businesses", Price: "Free, Pro $49.99/yr", AI: "Script Studio, on-device or cloud" }
 cover: /assets/img/projects/videocrew-home.jpg
 shots:
@@ -17,9 +17,21 @@ There's a Wear OS companion too. Your watch becomes the remote, with a live view
 
 ## Why it exists
 
-Short video is now how a lot of people find a teacher, a coach or a small business. But making a decent one alone means juggling a script, a camera, a prompter and an editing timeline. Most people give up at the edit.
+I built VideoCrew for me. I wanted to make short videos on my own, and every app I tried fell short in the same places.
 
-VideoCrew is built around one idea: **the edit should be a button.** If the app wrote the script, it already knows the shots, their order and their timing. So it can put the video together for you.
+- **Nothing broke a video into shots.** Teleprompter apps gave me one long scroll of text and expected one long take. That's not how good short video is made. It's made of short shots, each with one job.
+- **Nothing told me how to move between shots.** I wanted direction while I was filming: where to look as a shot starts, when to gesture, how to hold the end so the next shot cuts in cleanly. That's what turns a string of clips into something that flows.
+- **Editing was a massive job.** Film twenty takes and you've bought yourself an evening on a timeline, trimming, ordering and stitching. That's the point where I'd give up.
+
+So VideoCrew is built around one idea: **the edit should be a button.** If the app wrote the script, it already knows the shots, their order, their timing and how each one should start and end. So it can put the video together for you.
+
+## Built for short attention spans
+
+People decide in a second or two whether to keep watching, and a single static talking head loses them fast. VideoCrew is designed from the ground up for that.
+
+In Pro mode, the AI writes the script as **short, automated shots**, each just a line or two long, with an opening hook to stop the scroll. Every shot carries its own direction: a START cue for how to come in, CUE prompts in the middle, an END hold so the cut lands, and a zoom level so the framing changes from shot to shot. You film them one at a time on the teleprompter, only ever looking at the shot in front of you.
+
+The result has the pace short-form viewers expect, with a fresh shot every few seconds, but you don't have to plan or edit that pace by hand. The structure comes from the script, so the creator gets the rhythm of a cut-heavy edit with the effort of reading a few lines.
 
 ## Where the AI fits
 
