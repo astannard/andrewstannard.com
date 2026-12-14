@@ -9,10 +9,17 @@ layout: layouts/base.njk
 <dl class="proj-meta">
 {%- for k, v in facts %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}
 </dl>
+{% if link %}<p class="visit"><a href="{{ link }}" rel="noopener">Visit {{ link | replace("https://", "") | replace("/", "") }} &rarr;</a></p>{% endif %}
 </header>
 <div class="art">
-<figure class="full wrap"><canvas data-art="{{ art or 'gen:1' }}" data-cell="90" aria-hidden="true"></canvas></figure>
+{% if cover %}<figure class="full wrap hero-shot"><span class="shot-cover"><img src="{{ cover | url }}" alt="{{ title }} home page"></span></figure>{% else %}<figure class="full wrap"><canvas data-art="{{ art or 'gen:1' }}" data-cell="90" aria-hidden="true"></canvas></figure>{% endif %}
 {{ content | safe }}
+{% if shots %}<section class="full wrap shots" aria-label="Screenshots">
+<h2>Screens</h2>
+<div class="shot-grid">
+{%- for sh in shots %}<figure class="shot{% if sh.tall %} tall{% endif %}"><a href="{{ sh.src | url }}"><img src="{{ sh.src | url }}" alt="{{ sh.alt or sh.caption }}" loading="lazy"></a>{% if sh.caption %}<figcaption>{{ sh.caption }}</figcaption>{% endif %}</figure>{% endfor %}
+</div>
+</section>{% endif %}
 <nav class="next"><a href="/projects/"><span>Back to</span><strong>All projects &rarr;</strong></a></nav>
 </div>
 </article>
