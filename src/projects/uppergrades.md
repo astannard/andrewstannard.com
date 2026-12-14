@@ -4,11 +4,14 @@ order: 3
 status: Live
 art: "gen:7"
 link: https://uppergrades.com/
-summary: GCSE and IGCSE Computer Science revision built by a teacher. Every lesson stops to check you understood, then rewinds to exactly the moment you need.
+summary: GCSE Computer Science revision built by a teacher. Every lesson stops to check you understood, then rewinds to exactly the moment you need.
 facts: { What: "Online revision platform", For: "GCSE students, parents, schools", Price: "£19/month", Boards: "AQA, OCR, Edexcel, Cambridge" }
+cover: /assets/img/projects/uppergrades-home.jpg
+shots:
+  - { src: /assets/img/projects/uppergrades-why.jpg, caption: "Why I built it: test often, find the misunderstanding, fix it." }
 ---
 
-UpperGrades is revision for GCSE and IGCSE Computer Science, covering AQA, OCR, Pearson Edexcel and Cambridge IGCSE. It's built from my own classroom teaching, where my classes have averaged a Grade 7.
+UpperGrades is revision for GCSE and IGCSE Computer Science, covering AQA, OCR, Pearson Edexcel and Cambridge IGCSE. It's built from my own classroom teaching, where my classes have averaged a Grade 7 against a national average under 5.
 
 Each topic is a short video lesson, 5 to 12 minutes, on one examinable idea. The lesson stops to ask a question. Get it right and it carries on. Get it wrong and it rewinds to the exact point that explains it. There's in-browser Python and SQL practice for Paper 2 with nothing to install, written answers marked against the mark scheme with feedback on where marks were won or lost, and spaced review that brings topics back just as they start to fade. Parents get a dashboard showing how each child is doing.
 

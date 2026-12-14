@@ -26,7 +26,7 @@ heroArt: mic
 <div class="head-row"><h2 class="rough">On the bench</h2><a class="more" href="/projects/">every project &rarr;</a></div>
 <div class="now">
 {%- for p in collections.projects | sort(attribute="data.order") | limit(3) %}
-<article><span class="tape"></span><a href="{{ p.url }}" class="cover">{% if p.data.cover %}<canvas data-art="photo" data-src="{{ p.data.cover | url }}" data-cell="48" aria-hidden="true"></canvas>{% else %}<canvas data-art="{{ p.data.art }}" data-cell="48" aria-hidden="true"></canvas>{% endif %}</a><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p><span class="stamp {{ p.data.status | statusClass }}">{{ p.data.status }}</span></article>
+<article><span class="tape"></span><a href="{{ p.url }}" class="cover">{% if p.data.cover %}<span class="shot-cover"><img src="{{ p.data.cover | url }}" alt="" loading="lazy"></span>{% else %}<canvas data-art="{{ p.data.art }}" data-cell="48" aria-hidden="true"></canvas>{% endif %}</a><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p><span class="stamp {{ p.data.status | statusClass }}">{{ p.data.status }}</span></article>
 {%- endfor %}
 </div>
 </div>

@@ -242,7 +242,7 @@ canvas[data-art]{mix-blend-mode:var(--blend)}
 .card a.cover{text-decoration:none;display:block}
 
 /* ---------- project screenshots ---------- */
-.visit{margin:0 0 8px}
+.visit{margin:24px 0 0}
 .visit a{font:400 clamp(22px,3vw,30px)/1 var(--head);text-transform:uppercase}
 .shots{margin-top:48px}
 .shots h2{margin-top:0}
@@ -253,3 +253,11 @@ canvas[data-art]{mix-blend-mode:var(--blend)}
 .shot:nth-child(3n+2) img{box-shadow:8px 8px 0 var(--blue)}
 .shot.tall{max-width:360px;justify-self:center}
 .shot figcaption{font:400 14px/1.4 var(--type);margin-top:12px}
+/* real screenshots as covers: full colour, with a printed dot screen on top */
+.shot-cover{position:relative;display:block;overflow:hidden;background:var(--ink)}
+.now .shot-cover{aspect-ratio:16/10}
+.card .shot-cover{aspect-ratio:4/3;border-bottom:3px solid var(--ink)}
+.shot-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top}
+.card .shot-cover img,.now .shot-cover img{object-position:20% top}
+.shot-cover::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,rgba(0,0,0,.28) 1px,transparent 1.6px) 0 0/5px 5px;mix-blend-mode:multiply}
+.hero-shot .shot-cover{border:3px solid var(--ink);box-shadow:12px 12px 0 var(--pink)}

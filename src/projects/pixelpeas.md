@@ -6,6 +6,10 @@ art: "gen:5"
 link: https://pixelpeas.com/
 summary: Free little tools for app makers. Icons, favicons and store screenshots, made in the browser, and built so AI agents can drive them too.
 facts: { What: "Free browser tools", For: "App and web makers", Price: "Free, no sign-up", AI: "WebMCP + agent API" }
+cover: /assets/img/projects/pixelpeas-home.jpg
+shots:
+  - { src: /assets/img/projects/pixelpeas-icons.jpg, caption: "App Icon & Favicon Generator, with live iOS, Android and web previews." }
+  - { src: /assets/img/projects/pixelpeas-screens.jpg, caption: "Store Screenshot Framer in its panoramic layout. Both tools are callable by AI agents." }
 ---
 
 PixelPeas is a pod of small, free tools for the boring jobs around shipping an app. Right now there are two. The **App Icon & Favicon Generator** turns one square image into every icon iOS, Android and the web want, including an Xcode asset catalogue, adaptive Android icons, a multi-size `.ico`, a web manifest and the `<head>` tags to paste in. The **Store Screenshot Framer** wraps raw screenshots in a headline and a device bezel and exports them at the exact App Store and Google Play sizes.
@@ -37,15 +41,15 @@ The icon generator exposes actions like `icon_load_image`, `icon_set_options`, `
 That means you can say to your assistant "make my store screenshots from these five PNGs, dark background, big headline style, and write the captions from the release notes", and it can actually do it, end to end, while you watch.
 
 ```js
-await PixelPeasAgent.call("screenshots_set_style", { layout: "big-text" });
+await PixelPeasAgent.call("screenshots_set_style", {
+  size: "1290x2796", layout: "bigtext", font: "bebas", deviceFrame: "midnight"
+});
 await PixelPeasAgent.call("screenshots_add_slide", {
-  image: "http://localhost:8080/shot-1.png",
+  screenshot: "http://localhost:8080/shot-1.png",
   headline: "Film it in one take"
 });
 await PixelPeasAgent.call("screenshots_download", {});
 ```
-
-<p class="note">Parameter names above are illustrative. The real schemas come back from PixelPeasAgent.list().</p>
 
 ## The calls that mattered
 

@@ -1,11 +1,14 @@
 ---
 title: VideoCrew
 order: 2
-status: Live
+status: Building
 art: "gen:2"
 link: https://videocrew.app/
-summary: A whole video crew on your phone. Script it, film it on a teleprompter, and get a finished, captioned video without touching a timeline.
+summary: A whole video crew on your phone, launching on Android and Wear OS. Script it, film it on a teleprompter, and get a finished, captioned video without touching a timeline.
 facts: { What: "Android + Wear OS app", For: "Solo creators, teachers, small businesses", Price: "Free, Pro $49.99/yr", AI: "Script Studio, on-device or cloud" }
+cover: /assets/img/projects/videocrew-home.jpg
+shots:
+  - { src: /assets/img/projects/videocrew-script.jpg, caption: "AI Script Studio turns a topic and rough bullets into numbered, timed shots." }
 ---
 
 VideoCrew is a film crew for one. You give it a topic and a few rough bullet points, and it writes a multi-shot script. You film each shot on a built-in teleprompter that tells you when to start, what to say and when to stop. Then it assembles the good takes, trims the silences, matches the colour and sound, adds captions and exports a vertical 1080×1920 video, all on the phone.
@@ -37,4 +40,8 @@ The interesting decision was how to run the AI. VideoCrew gives you four choices
 
 **Phone first, laptop never.** Every feature had to pass one test: can you finish the video without opening a computer? If not, it didn't ship.
 
-**Android first.** It's where on-device AI and the watch remote were possible soonest. iPhone and Apple Watch versions are on the way.
+**Android first.** It's where on-device AI and the watch remote were possible soonest. The Android and Wear OS apps come first, with iPhone and Apple Watch versions to follow.
+
+## Where it's at
+
+The mobile apps aren't in the stores yet. The site is up at [videocrew.app](https://videocrew.app/) and the Android and Wear OS apps are getting ready for launch.
