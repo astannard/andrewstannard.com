@@ -240,3 +240,16 @@ canvas[data-art]{mix-blend-mode:var(--blend)}
 .proj-meta dt{font:400 13px/1.3 var(--type)}
 .proj-meta dd{margin:4px 0 0;font-weight:800}
 .card a.cover{text-decoration:none;display:block}
+
+/* ---------- project screenshots ---------- */
+.visit{margin:0 0 8px}
+.visit a{font:400 clamp(22px,3vw,30px)/1 var(--head);text-transform:uppercase}
+.shots{margin-top:48px}
+.shots h2{margin-top:0}
+.shot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(18px,3vw,32px);align-items:start}
+.shot{margin:0;transform:rotate(var(--r,0))}
+.shot:nth-child(odd){--r:-.5deg}.shot:nth-child(even){--r:.6deg}
+.shot img{display:block;width:100%;height:auto;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--pink);background:var(--paper)}
+.shot:nth-child(3n+2) img{box-shadow:8px 8px 0 var(--blue)}
+.shot.tall{max-width:360px;justify-self:center}
+.shot figcaption{font:400 14px/1.4 var(--type);margin-top:12px}
