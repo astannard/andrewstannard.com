@@ -8,7 +8,7 @@ summary: GCSE Computer Science revision built by a teacher. Every lesson stops t
 facts: { What: "Online revision platform", For: "GCSE students, parents, schools", Price: "£19/month", Boards: "AQA, OCR, Edexcel, Cambridge" }
 cover: /assets/img/projects/uppergrades-home.jpg
 shots:
-  - { src: /assets/img/projects/uppergrades-why.jpg, caption: "Why I built it: test often, find the misunderstanding, fix it." }
+  - { src: /assets/img/projects/uppergrades-progress.jpg, caption: "The parent view: checkpoints passed each day, and topics revisited where gaps showed up." }
 ---
 
 UpperGrades is revision for GCSE and IGCSE Computer Science, covering AQA, OCR, Pearson Edexcel and Cambridge IGCSE. It's built from my own classroom teaching, where my classes have averaged a Grade 7 against a national average under 5.
