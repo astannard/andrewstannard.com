@@ -5,7 +5,12 @@
   "url": "https://andrewstannard.com",
   "description": "Products, approaches, thoughts and ideas. Talks on building small products and cutting scope.",
   "email": "hello@andrewstannard.com",
-  "photo": "",
+  "photo": "/assets/img/me/andy-print-1.jpg",
+  "pressPhotos": [
+    { "print": "/assets/img/me/andy-print-1.jpg", "cutout": "/assets/img/me/andy-cutout-1.webp", "alt": "Andy, close-up, screenprinted in pink, blue and black" },
+    { "print": "/assets/img/me/andy-print-2.jpg", "cutout": "/assets/img/me/andy-cutout-2.webp", "alt": "Andy, head and shoulders, screenprinted in pink, blue and black" },
+    { "print": "/assets/img/me/andy-print-3.jpg", "cutout": "/assets/img/me/andy-cutout-3.webp", "alt": "Andy's head as a cut-out screenprint sticker" }
+  ],
   "placeholder": true,
   "social": [
     { "label": "GitHub", "url": "https://github.com/astannard" },

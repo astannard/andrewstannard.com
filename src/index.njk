@@ -1,6 +1,7 @@
 ---
 title: Home
 heroArt: mic
+heroPhoto: /assets/img/me/andy-cutout-3.webp
 ---
 <section class="hero">
 <div class="wrap">
@@ -15,7 +16,11 @@ heroArt: mic
 </div>
 </div>
 <div class="stage">
+{%- if heroPhoto %}
+<img class="stage-photo" src="{{ heroPhoto | url }}" alt="Screenprinted portrait of {{ site.name }}" width="802" height="1354">
+{%- else %}
 <canvas data-art="{{ heroArt }}" data-cell="64" aria-label="Screenprinted halftone microphone"></canvas>
+{%- endif %}
 <p class="scrawl" style="left:-4%;bottom:4%">available<br>for talks!</p>
 </div>
 </div>

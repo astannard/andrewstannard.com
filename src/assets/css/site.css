@@ -71,6 +71,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:.92;margin:0;text-t
 .stage::before{content:"";position:absolute;inset:4% -30% 2% 6%;background:var(--pink);mix-blend-mode:var(--blend);
   clip-path:polygon(3% 0,100% 2%,98% 100%,0 96%,2% 60%,0 40%)}
 .stage canvas{position:relative;width:100%;height:100%}
+.stage-photo{position:relative;width:auto;height:100%;margin-inline:auto;object-fit:contain;transform:rotate(-3deg);filter:drop-shadow(8px 8px 0 var(--ink))}
 .scrawl{font:400 clamp(20px,2.4vw,30px)/1.1 var(--hand);color:var(--blue);position:absolute;transform:rotate(-7deg);z-index:2}
 .scrawl svg{width:90px;height:50px;stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round}
 
@@ -192,6 +193,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:.92;margin:0;text-t
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start;padding-block:clamp(32px,6vw,72px)}
 .portrait{position:relative}
 .portrait canvas{width:100%;aspect-ratio:4/5;background:var(--blue)}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transform:rotate(1.5deg);box-shadow:10px 10px 0 var(--blue)}
 .portrait .ph{position:absolute;bottom:-12px;left:12px}
 .about h1{font-size:clamp(60px,10vw,150px);line-height:.84}
 .bio{margin-top:22px}
@@ -201,6 +203,14 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:.92;margin:0;text-t
 .kit h3{font-size:clamp(28px,3vw,38px);margin-bottom:12px}
 .kit p{margin:0;font-size:16px}
 .kit .copy{position:static;margin-top:14px}
+.press-title{font-size:clamp(28px,3vw,38px);margin:clamp(28px,4vw,44px) 0 16px}
+.press{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,28px)}
+.press li:nth-child(odd){transform:rotate(-1.2deg)}
+.press li:nth-child(even){transform:rotate(1deg)}
+.press img{width:100%;height:auto;border:3px solid currentColor}
+.press span{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.press a{font:400 15px/1 var(--head);text-transform:uppercase;text-decoration:none;background:var(--pink);color:#fff;min-height:44px;padding:0 12px;display:inline-flex;align-items:center}
+.press a+a{background:var(--blue)}
 .talks{list-style:none;margin:0;padding:0;counter-reset:t}
 .talks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;padding:24px 0;border-top:3px solid currentColor;align-items:baseline}
 .talks h3{font-size:clamp(32px,4.4vw,56px);line-height:.95}
@@ -224,6 +234,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:.92;margin:0;text-t
 @media (max-width:600px){
   .gigs thead{display:none}.gigs tr{display:grid;padding-block:10px;border-bottom:2px solid currentColor}.gigs td{border:0;padding:3px 0}
   .talks li{grid-template-columns:minmax(0,1fr)}.talks .fmt{grid-row:auto;grid-column:1}
+  .press{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 canvas[data-art]{mix-blend-mode:var(--blend)}

@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% if title and page.url != "/" %}{{ title }} | {% endif %}{{ site.name }}</title>
 <meta name="description" content="{{ summary or site.description }}">
+{%- if site.photo %}
+<meta property="og:image" content="{{ site.url }}{{ (cover or site.photo) | url }}">
+{%- endif %}
 <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.name }}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,600;0,800;1,400&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
