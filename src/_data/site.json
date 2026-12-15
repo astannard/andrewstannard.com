@@ -5,7 +5,7 @@
   "url": "https://andrewstannard.com",
   "description": "Products, approaches, thoughts and ideas. Talks on building small products and cutting scope.",
   "email": "hello@andrewstannard.com",
-  "photo": "",
+  "photo": "/assets/img/me/andy-print-1.jpg",
   "placeholder": true,
   "social": [
     { "label": "GitHub", "url": "https://github.com/astannard" },

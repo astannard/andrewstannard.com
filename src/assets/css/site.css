@@ -71,6 +71,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:.92;margin:0;text-t
 .stage::before{content:"";position:absolute;inset:4% -30% 2% 6%;background:var(--pink);mix-blend-mode:var(--blend);
   clip-path:polygon(3% 0,100% 2%,98% 100%,0 96%,2% 60%,0 40%)}
 .stage canvas{position:relative;width:100%;height:100%}
+.stage-photo{position:relative;width:auto;height:100%;margin-inline:auto;object-fit:contain;transform:rotate(-3deg);filter:drop-shadow(8px 8px 0 var(--ink))}
 .scrawl{font:400 clamp(20px,2.4vw,30px)/1.1 var(--hand);color:var(--blue);position:absolute;transform:rotate(-7deg);z-index:2}
 .scrawl svg{width:90px;height:50px;stroke:currentColor;fill:none;stroke-width:3;stroke-linecap:round}
 
@@ -192,6 +193,7 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:.92;margin:0;text-t
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start;padding-block:clamp(32px,6vw,72px)}
 .portrait{position:relative}
 .portrait canvas{width:100%;aspect-ratio:4/5;background:var(--blue)}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transform:rotate(1.5deg);box-shadow:10px 10px 0 var(--blue)}
 .portrait .ph{position:absolute;bottom:-12px;left:12px}
 .about h1{font-size:clamp(60px,10vw,150px);line-height:.84}
 .bio{margin-top:22px}

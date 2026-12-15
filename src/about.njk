@@ -5,7 +5,7 @@ permalink: /about/
 <section class="wrap about">
 <div class="portrait">
 {%- if site.photo %}
-<canvas data-art="photo" data-src="{{ site.photo | url }}" data-cell="80" role="img" aria-label="Portrait of {{ site.name }}"></canvas>
+<img src="{{ site.photo | url }}" alt="Screenprinted portrait of {{ site.name }}" width="1200" height="1500">
 {%- else %}
 <canvas data-art="head" data-cell="56" role="img" aria-label="Placeholder portrait silhouette"></canvas>
 <p class="ph">Placeholder: set "photo" in site.json and it gets halftoned the same way.</p>
