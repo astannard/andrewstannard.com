@@ -17,13 +17,22 @@ Each topic is a short video lesson, 5 to 12 minutes, on one examinable idea. The
 
 ## Why it exists
 
-Most revision is passive. A student watches a video, nods along, and has learned nothing they can use in an exam. In a classroom I'd stop and ask a question, see the blank face, and go back. Video can't see the blank face, so I built one that asks.
+When I trained as a teacher I looked hard at the revision sites my students were using, and two things kept bothering me.
 
-The other reason is cost. A private tutor runs £160 to £240 a month. Plenty of families can't do that, but they can do £19.
+- **The questions didn't look like the exam.** Exam questions are written in a particular way, with command words like "describe", "explain" and "compare", mark allocations, and scenarios to apply knowledge to. Most revision sites asked something else entirely, so students practised one kind of question and met a different kind on the day.
+- **They only went surface deep.** Most of it was multiple choice. Picking the right answer from four is recognition, not recall, and it never makes you build an answer the way a 6-mark question does.
+
+I wanted a service that would **challenge and push students**, not just keep them busy. That means giving them exam-like questions, written and marked the way the real ones are. And it means **adapting to each student**: tracking the areas where they're weak, bringing those back again and again, and pushing them on until they reach mastery, rather than letting them revise what they already know because it feels good.
+
+That's also how I teach. My classes have averaged a Grade 7 by testing often, finding exactly what each student has misunderstood, and working on it until it sticks. UpperGrades is that approach, available to every student, at home.
+
+It also had to be affordable. A private tutor runs £160 to £240 a month. Plenty of families can't do that, but they can do £19.
 
 ## The calls that mattered
 
-**Check, don't just show.** The checkpoint-and-rewind loop is the whole product. Everything else supports it.
+**Check, don't just show.** The checkpoint-and-rewind loop means no lesson moves on until the student has shown they understood it.
+
+**Track weakness, chase mastery.** Every answer feeds a picture of what each student is weak at. Spaced review brings those topics back just as they start to fade, until they're secure.
 
 **Mark it like the exam does.** Students lose most marks on written answers, not on knowledge. Feedback against the actual mark scheme criteria teaches the exam technique tutors charge for.
 
